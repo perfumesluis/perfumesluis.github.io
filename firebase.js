@@ -73,9 +73,9 @@ startAnalyticsSafely();
 // ID del administrador maestro.
 // IMPORTANTE: cambia este correo por el del dueño de Perfumes Luis. Quien se registre
 // con este correo recibe el rol "admin" en Firestore (colección "users").
-const ADMIN_EMAIL = "mandreisport@gmail.com";
+const ADMIN_EMAIL = "perfumes.luisito@gmail.com";
 // Correos que la interfaz reconoce como administrador (se conserva el que ya usaba app.js).
-const ADMIN_EMAILS = [ADMIN_EMAIL, "mandreistore@gmail.com"];
+const ADMIN_EMAILS = [ADMIN_EMAIL, "perfumes.luisito@gmail.com"];
 
 /* ==========================================================================
    MÓDULO: AUTENTICACIÓN
