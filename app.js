@@ -41,7 +41,7 @@ import {
 // Cámbialo aquí si el pedido debe ir a otro número (p. ej. 51933793291).
 const STORE = {
     name: "Perfumes Luis",
-    whatsapp: "51920700665",
+    whatsapp: "51933793291",
     orderPrefix: "PL"
 };
 
@@ -120,8 +120,8 @@ const PAY = {
     rows: [ // [etiqueta, valor que se copia, valor que se muestra]
         ["BCP Soles", "19137808465066", "19137808465066"],
         ["CCI", "00219113780846506651", "00219113780846506651"],
-        ["Yape", "933793291", "933 793 291"],
-        ["Yape y Plin", "920700665", "920 700 665"]
+        ["Yape", "933 793 291", "933 793 291"],
+        ["Yape y Plin", "920 700 665", "920 700 665"]
     ]
 };
 const GENDERS = { dama: "Dama", varon: "Varón" };
